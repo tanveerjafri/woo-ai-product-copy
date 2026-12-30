@@ -1,0 +1,8 @@
+.wapc-table img { width: 40px; height: 40px; object-fit: cover; vertical-align: middle; margin-right: 8px; border-radius: 3px; }
+.wapc-bulk { margin: 12px 0; clear: both; }
+.wapc-progress, .wapc-msg { margin-left: 10px; color: #50575e; }
+.wapc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 20px; }
+.wapc-label { font-weight: 600; margin: 4px 0; }
+.wapc-current { background: #f6f7f7; padding: 8px 10px; border-radius: 3px; max-height: 220px; overflow: auto; }
+.wapc-review td { background: #fbfbfc; }
+@media (max-width: 960px) { .wapc-grid { grid-template-columns: 1fr; } }
